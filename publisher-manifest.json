@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "canonical_revision": "adb927d7694675cd5c6d8837ad65f5e5e73ae5f1",
+  "canonical_revision": "3ffd0abdb34acf39b6c74529581ce11553c9a315",
   "base_url": "https://donaldthelameduck.com",
   "files": {
     "404.html": {
@@ -52,8 +52,8 @@
       "bytes": 1404
     },
     "site/assets/falling-king/fall.mp4": {
-      "sha256": "5f8d2c9a1ff0d8f05aa187fcc45fd134f3960c98c6f79204e2fe8e26c9795587",
-      "bytes": 2471269
+      "sha256": "0697fe98c13845ddb1fd5f9d5aa08110fefddf5c7afe220a7efea3276e2dd14f",
+      "bytes": 2510798
     },
     "site/assets/falling-king/king.webp": {
       "sha256": "6e05b3e6dbb6cfbd9083d620f698656116204d5826a8734d27d5cc0cb8fb5938",

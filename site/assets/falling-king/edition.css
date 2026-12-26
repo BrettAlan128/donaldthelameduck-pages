@@ -1,0 +1,49 @@
+/* Falling King merchandise edition. Existing comic canon and layouts stay intact. */
+.falling-king-hero{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:clamp(1.5rem,4vw,4.5rem);padding:clamp(2rem,5vw,5rem) 0;border-bottom:1px solid #cdc5b4}
+.fk-intro h1{font-family:Georgia,serif;font-weight:700;letter-spacing:-.055em;line-height:.95;font-size:clamp(3rem,6.5vw,6.5rem);margin:.5rem 0 1.2rem;color:#222520}
+.fk-deck{font-size:clamp(1.12rem,2vw,1.55rem);max-width:33ch;line-height:1.45}
+.fk-actions{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin:1.6rem 0}
+.fk-caption{color:#5b6259;font-size:.9rem;line-height:1.55;margin-top:1rem}
+.fk-art{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(.4rem,1.5vw,1.5rem);align-items:center;margin:0;min-width:0}
+.fk-act{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;align-self:stretch;gap:.65rem;min-width:0;text-align:center;background:#eee8d9;border:1px solid #d8d1c4;padding:clamp(.3rem,1vw,1rem)}
+.fk-act img{display:block;max-width:100%;width:auto;height:auto;object-fit:contain;min-height:0}
+.fk-act span{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;font-weight:700;color:#334b3e}
+.fk-merch,.fk-market{padding:clamp(2rem,5vw,4rem) 0;border-bottom:1px solid #cdc5b4}
+.fk-products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.fk-product{padding:clamp(1rem,2.5vw,2rem);border:1px solid #c3bda9;background:#fffdf8;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;min-width:0;gap:1.25rem}
+.fk-product h3{font-family:Georgia,serif;font-size:clamp(1.3rem,3vw,2rem);margin:.4rem 0 .6rem;line-height:1.1}
+.fk-product .fk-price{font-weight:700;font-size:1.35rem;color:#334b3e;margin:1.1rem 0 0}
+.fk-product .fk-price small{font-size:.75rem;font-weight:400}
+.fk-actions a,.fk-product a{overflow-wrap:anywhere;min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:760px){.falling-king-hero{grid-template-columns:1fr;gap:1.25rem}.fk-products{grid-template-columns:1fr}.fk-intro h1{font-size:clamp(2.8rem,11vw,4.8rem)}.fk-art{max-width:540px;margin:auto}}
+@media(prefers-reduced-motion:reduce){.falling-king-hero *{animation:none!important;transition:none!important}}
+.fk-film{width:min(100%,calc(66vh * 16 / 9));min-width:min(100%,30rem);margin:0 auto}
+.fk-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#eee8d9;border:1px solid #d8d1c4}
+.fk-film-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1.25rem;margin-top:.75rem}
+.fk-film-bar p{margin:0;flex:1 1 18rem;color:#5b6259;font-size:.9rem;line-height:1.5}
+.fk-film-controls{display:flex;gap:.6rem}
+.fk-film-controls button{min-height:44px;padding:.5rem 1rem;border:1px solid #334b3e;background:#fffdf8;color:#334b3e;font:700 .95rem Arial,Helvetica,sans-serif;cursor:pointer}
+@media(hover:hover){.fk-film-controls button:hover{background:#334b3e;color:#fffdf8}}
+.publication-home .publication-main:has(>.fk-film){padding-top:clamp(1rem,2.5vw,2rem)}
+.fk-film-controls [data-fk-play]{min-width:5.5rem}.fk-film-controls [data-fk-sound]{min-width:9rem}
+.fk-photos{display:grid;grid-template-columns:1fr 1fr;width:100%;background:#fff;border:1px solid #e3decf}
+.fk-photos figure{margin:0;padding:.75rem;text-align:center;min-width:0}
+.fk-photos img{display:block;width:100%;height:auto;aspect-ratio:9/10;object-fit:contain}
+.fk-photos figcaption{color:#5b6259;font-size:.85rem;margin-top:.4rem}
+.fk-product:has(.fk-photos){justify-content:flex-start}.fk-product:has(.fk-photos)>.button{margin-top:auto}
+.fk-product:has(.fk-buy){align-items:stretch}
+.fk-buy{display:grid;gap:.9rem;margin-top:auto}
+.fk-buy fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+.fk-buy fieldset[hidden]{display:none}
+.fk-buy legend,.fk-size span{font-weight:700;font-size:.95rem;padding:0;margin-bottom:.4rem;display:block}
+.fk-buy fieldset label{position:relative;cursor:pointer}
+.fk-buy fieldset input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.fk-buy fieldset span{display:flex;align-items:center;min-height:44px;padding:.4rem 1rem;border:1px solid #8a8878;background:#fffdf8}
+.fk-buy fieldset input:checked+span{border-color:#334b3e;background:#334b3e;color:#fffdf8;font-weight:700}
+.fk-buy fieldset input:focus-visible+span,.fk-size select:focus-visible{outline:3px solid #245a73;outline-offset:3px}
+.fk-size select{width:100%;min-height:48px;padding:.5rem .75rem;border:1px solid #8a8878;background:#fffdf8;color:#222520;font:1rem Arial,Helvetica,sans-serif}
+.fk-buy .button{width:100%;min-height:48px;justify-content:center;text-align:center;cursor:pointer}
+.fk-buy .button:disabled{opacity:.55;cursor:not-allowed}
+.fk-buy .fk-detail{font:400 1rem Arial,Helvetica,sans-serif;letter-spacing:normal;text-transform:none;color:#334b3e;justify-self:start}
+.fk-film-shop{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:#334b3e}
+.fk-film-bar small{font-size:.85rem}
